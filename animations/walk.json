@@ -1,0 +1,57 @@
+{
+  "name": "walk",
+  "description": "Standard 8-frame walk cycle",
+  "loop": true,
+  "fps": 8,
+  "default_frames": 8,
+  "keyframes": [
+    {
+      "pose_name": "contact_right",
+      "pose_description": "right foot forward touching ground, left foot back",
+      "movement_description": "weight shifting to right leg, arms in opposite swing",
+      "key_changes": ["right leg extended forward", "left arm forward", "slight forward lean"]
+    },
+    {
+      "pose_name": "recoil_right",
+      "pose_description": "right leg bearing weight, body lowering slightly",
+      "movement_description": "absorbing impact, knee bending",
+      "key_changes": ["right knee bent", "body lower", "arms at mid-swing"]
+    },
+    {
+      "pose_name": "passing_right",
+      "pose_description": "right leg straight, left leg passing by",
+      "movement_description": "left leg swinging forward, body at normal height",
+      "key_changes": ["legs close together", "left leg mid-swing", "arms crossing body"]
+    },
+    {
+      "pose_name": "high_point_right",
+      "pose_description": "pushing off right foot, left leg forward",
+      "movement_description": "body at highest point in stride, pushing forward",
+      "key_changes": ["right foot on toes", "left knee high", "body elevated"]
+    },
+    {
+      "pose_name": "contact_left",
+      "pose_description": "left foot forward touching ground, right foot back",
+      "movement_description": "weight shifting to left leg, arms in opposite swing",
+      "key_changes": ["left leg extended forward", "right arm forward", "slight forward lean"]
+    },
+    {
+      "pose_name": "recoil_left",
+      "pose_description": "left leg bearing weight, body lowering slightly",
+      "movement_description": "absorbing impact, knee bending",
+      "key_changes": ["left knee bent", "body lower", "arms at mid-swing"]
+    },
+    {
+      "pose_name": "passing_left",
+      "pose_description": "left leg straight, right leg passing by",
+      "movement_description": "right leg swinging forward, body at normal height",
+      "key_changes": ["legs close together", "right leg mid-swing", "arms crossing body"]
+    },
+    {
+      "pose_name": "high_point_left",
+      "pose_description": "pushing off left foot, right leg forward",
+      "movement_description": "body at highest point in stride, pushing forward",
+      "key_changes": ["left foot on toes", "right knee high", "body elevated"]
+    }
+  ]
+}

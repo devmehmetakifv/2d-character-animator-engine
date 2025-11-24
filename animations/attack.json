@@ -1,0 +1,45 @@
+{
+  "name": "attack",
+  "description": "Basic melee attack swing sequence",
+  "loop": false,
+  "fps": 12,
+  "default_frames": 6,
+  "keyframes": [
+    {
+      "pose_name": "ready",
+      "pose_description": "combat stance with weapon ready",
+      "movement_description": "alert and prepared for attack",
+      "key_changes": ["weapon raised", "body turned slightly", "weight balanced"]
+    },
+    {
+      "pose_name": "windup",
+      "pose_description": "pulling back for powerful swing",
+      "movement_description": "winding up attack, building maximum power",
+      "key_changes": ["weapon pulled back far", "body coiled", "weight on back foot"]
+    },
+    {
+      "pose_name": "swing",
+      "pose_description": "mid-swing with weapon in motion",
+      "movement_description": "releasing stored energy, fast motion blur",
+      "key_changes": ["weapon mid-arc", "body rotating forward", "motion lines optional"]
+    },
+    {
+      "pose_name": "impact",
+      "pose_description": "moment of impact at full extension",
+      "movement_description": "maximum reach, strike connecting",
+      "key_changes": ["weapon fully extended", "body stretched forward", "weight fully shifted"]
+    },
+    {
+      "pose_name": "follow_through",
+      "pose_description": "continuing past impact point",
+      "movement_description": "momentum carrying through the strike",
+      "key_changes": ["weapon past target", "body still rotating", "slight overextension"]
+    },
+    {
+      "pose_name": "recovery",
+      "pose_description": "returning to ready stance",
+      "movement_description": "recovering balance and position",
+      "key_changes": ["pulling back to center", "regaining balance", "weapon returning to ready"]
+    }
+  ]
+}

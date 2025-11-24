@@ -1,0 +1,33 @@
+{
+  "name": "idle",
+  "description": "Subtle breathing idle animation",
+  "loop": true,
+  "fps": 6,
+  "default_frames": 4,
+  "keyframes": [
+    {
+      "pose_name": "neutral",
+      "pose_description": "standing relaxed in neutral position",
+      "movement_description": "at rest, balanced stance, calm",
+      "key_changes": ["neutral stance", "arms relaxed at sides", "looking forward"]
+    },
+    {
+      "pose_name": "breathe_in",
+      "pose_description": "chest slightly expanded, subtle rise",
+      "movement_description": "inhaling, slight body expansion",
+      "key_changes": ["chest expanded 1-2px", "shoulders raised slightly", "body slightly taller"]
+    },
+    {
+      "pose_name": "breathe_hold",
+      "pose_description": "held breath moment, alert",
+      "movement_description": "top of breath cycle, maximum expansion",
+      "key_changes": ["maximum chest expansion", "alert posture", "possible eye blink"]
+    },
+    {
+      "pose_name": "breathe_out",
+      "pose_description": "relaxing exhale, settling down",
+      "movement_description": "exhaling, body relaxing and settling",
+      "key_changes": ["chest deflating", "shoulders lowering", "relaxed settled posture"]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "run",
+  "description": "Dynamic running cycle with airborne phases",
+  "loop": true,
+  "fps": 12,
+  "default_frames": 8,
+  "keyframes": [
+    {
+      "pose_name": "contact_right",
+      "pose_description": "right foot striking ground, body leaning forward aggressively",
+      "movement_description": "aggressive forward momentum, arms pumping hard",
+      "key_changes": ["right leg extended", "strong forward lean", "left arm forward high"]
+    },
+    {
+      "pose_name": "compression_right",
+      "pose_description": "right leg deeply compressed, absorbing impact",
+      "movement_description": "storing energy for explosive push-off",
+      "key_changes": ["deep knee bend right leg", "body compressed", "arms mid-transition"]
+    },
+    {
+      "pose_name": "drive_right",
+      "pose_description": "pushing off right foot with full power",
+      "movement_description": "explosive push, left knee driving up high",
+      "key_changes": ["right leg fully extended", "left knee very high", "arms driving forward"]
+    },
+    {
+      "pose_name": "airborne_right",
+      "pose_description": "both feet off ground, left leg leading",
+      "movement_description": "flight phase, body stretched forward",
+      "key_changes": ["no ground contact", "body stretched forward", "legs in full stride"]
+    },
+    {
+      "pose_name": "contact_left",
+      "pose_description": "left foot striking ground, body leaning forward",
+      "movement_description": "aggressive forward momentum, arms pumping",
+      "key_changes": ["left leg extended", "strong forward lean", "right arm forward high"]
+    },
+    {
+      "pose_name": "compression_left",
+      "pose_description": "left leg deeply compressed, absorbing impact",
+      "movement_description": "storing energy for push-off",
+      "key_changes": ["deep knee bend left leg", "body compressed", "arms mid-transition"]
+    },
+    {
+      "pose_name": "drive_left",
+      "pose_description": "pushing off left foot powerfully",
+      "movement_description": "explosive push, right knee driving up",
+      "key_changes": ["left leg fully extended", "right knee very high", "arms driving"]
+    },
+    {
+      "pose_name": "airborne_left",
+      "pose_description": "both feet off ground, right leg leading",
+      "movement_description": "flight phase, body stretched",
+      "key_changes": ["no ground contact", "body stretched forward", "legs in stride position"]
+    }
+  ]
+}

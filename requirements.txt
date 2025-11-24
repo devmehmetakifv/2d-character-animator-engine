@@ -1,0 +1,19 @@
+# 2D Character Animator Engine Dependencies
+# Core OpenAI SDK
+openai>=1.50.0
+
+# Image Processing
+pillow>=10.0.0
+numpy>=1.24.0
+
+# CLI Interface
+click>=8.0.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Async HTTP (for parallel frame generation)
+httpx>=0.25.0
+
+# Progress bars
+tqdm>=4.66.0

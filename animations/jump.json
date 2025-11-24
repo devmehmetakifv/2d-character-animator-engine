@@ -1,0 +1,45 @@
+{
+  "name": "jump",
+  "description": "Complete jump sequence from anticipation to landing",
+  "loop": false,
+  "fps": 10,
+  "default_frames": 6,
+  "keyframes": [
+    {
+      "pose_name": "anticipation",
+      "pose_description": "deep crouch preparing to jump",
+      "movement_description": "coiling energy, gathering power in legs",
+      "key_changes": ["deep knee bend", "arms pulled back", "body compressed low"]
+    },
+    {
+      "pose_name": "launch",
+      "pose_description": "explosive upward push, legs extending",
+      "movement_description": "powerful launch from ground, full leg extension",
+      "key_changes": ["legs pushing straight", "arms swinging up", "body elongating upward"]
+    },
+    {
+      "pose_name": "rise",
+      "pose_description": "ascending through air, legs tucking",
+      "movement_description": "rising through air, gaining maximum height",
+      "key_changes": ["feet leaving ground", "knees bending up", "arms raised"]
+    },
+    {
+      "pose_name": "apex",
+      "pose_description": "peak of jump at maximum height",
+      "movement_description": "momentary weightlessness at highest point",
+      "key_changes": ["body at highest point", "legs extended or tucked", "arms out for balance"]
+    },
+    {
+      "pose_name": "fall",
+      "pose_description": "descending, legs extending for landing",
+      "movement_description": "falling back to ground, preparing for impact",
+      "key_changes": ["body descending", "legs extending downward", "arms out for balance"]
+    },
+    {
+      "pose_name": "land",
+      "pose_description": "impact absorption with deep knee bend",
+      "movement_description": "landing impact, absorbing shock through legs",
+      "key_changes": ["feet on ground", "deep knee bend", "arms forward for balance"]
+    }
+  ]
+}
